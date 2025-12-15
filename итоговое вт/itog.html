@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ILC — Юридический полис 24/7</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__container">
+      <div class="header__logo">
+        <img src="images/logo.png" alt="ILC International Legal Center" class="header__logo-img">
+        <span class="header__logo-text">Первый цифровой международный юридический центр</span>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav nav--desktop" id="mainNav">
+        <ul class="nav-list">
+          <li><a href="#about">О компании</a></li>
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#sirius">Sirius</a></li>
+          <li><a href="#tariffs">Тарифы</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <span class="phone">8 (800) 511-37-68</span>
+        <button class="btn btn--login">Войти</button>
+      </div>
+    </div>
+    <nav class="nav nav--mobile">
+      <ul class="nav-list">
+        <li><a href="#about">О компании</a></li>
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#sirius">Sirius</a></li>
+        <li><a href="#tariffs">Тарифы</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero__container">
+        <div class="hero__content">
+          <h1 class="hero__title">Юридический полис ILC — быстрое решение сложных вопросов 24/7</h1>
+          <p class="hero__subtitle">Ваша личная команда профессиональных юристов, которая всегда под рукой. А также доступ к бонусам партнерской программы — доход до $260 с каждого полиса, купленного по вашему приглашению.</p>
+          <button class="btn btn--cta" id="openModal">Попробовать бесплатно</button>
+        </div>
+        <div class="hero__image">
+          <img src="images/hero-image.png" alt="Юристы и клиенты" class="hero__image-img">
+          <div class="hero__bonus-circle">
+            <div class="hero__bonus-text">
+              Доход до <span class="hero__bonus-amount">$260</span><br>с каждого полиса
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="features" id="features">
+      <div class="container features__container">
+        <div class="feature-card">
+          <div class="feature-card__icon">
+            <img src="images/icon-support.png" alt="Юридическая поддержка 24/7">
+          </div>
+          <h3 class="feature-card__title">Юридическая поддержка 24/7</h3>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">
+            <img src="images/icon-options.png" alt="Множество возможностей">
+          </div>
+          <h3 class="feature-card__title">Множество возможностей в одном полисе</h3>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">
+            <img src="images/icon-bonus.png" alt="Бонусы партнерской программы">
+          </div>
+          <h3 class="feature-card__title">Бонусы партнерской программы</h3>
+        </div>
+      </div>
+    </section>
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about__content">
+          <div class="about__text">
+            <h2 class="about__title">ILC</h2>
+            <p class="about__subtitle">Ваша личная online команда юристов</p>
+            <p class="about__description">
+              Мы предоставляем комплексный консалтинговый сервис с полной системой обслуживания для частных клиентов и для бизнеса, с использованием новейших цифровых технологий.
+            </p>
+          </div>
+          <ul class="about__stats">
+            <li class="stat-card stat-card--large">
+              <div class="stat-number">100+ тыс.</div>
+              <div class="stat-label">Клиентов по всему миру</div>
+            </li>
+            <li class="stat-card">
+              <div class="stat-number">15 лет</div>
+              <div class="stat-label">Опытных юристов в штате</div>
+            </li>
+            <li class="stat-card">
+              <div class="stat-number">50+</div>
+              <div class="stat-label">Опытных юристов в штате</div>
+            </li>
+            <li class="stat-card">
+              <div class="stat-number">SIRIUS</div>
+              <div class="stat-label">Система на базе<br>искусственного интеллекта</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="services" id="services">
+      <div class="container">
+        <h2>Даём поддержку</h2>
+        <ul class="services-grid">
+          <li>
+            <img src="images/icon-business.svg" alt="Бизнесу" />
+            <h3>Бизнесу</h3>
+            <p>Услуги профессиональных юристов для вашей компании по фиксированному тарифу — это в несколько раз выгоднее, чем содержать свой штат.</p>
+          </li>
+          <li>
+            <img src="images/icon-startup.svg" alt="StartUP проектам" />
+            <h3>StartUP проектам</h3>
+            <p>Эксперты ILC помогут выбрать оптимальную правовую форму для ведения бизнеса, оптимизировать налоги и подготовить необходимый пакет документов.</p>
+          </li>
+          <li>
+            <img src="images/icon-private.svg" alt="Частным клиентам" />
+            <h3>Частным клиентам</h3>
+            <p>Оперативные решения сложных вопросов в режиме онлайн: ДТП, наследство, страховые споры, земельные и имущественные процессы, защита прав.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="sirius" id="sirius">
+      <div class="container">
+        <div class="sirius__content">
+          <div class="sirius__phone">
+            <div class="sirius__phone-screen">
+              <img src="images/sirius-device.png" alt="SIRIUS AI интерфейс">
+              <div class="sirius__chat-bubble">
+                <p>Чем я могу вам помочь?</p>
+                <button class="btn btn--mini">Задать вопрос</button>
+              </div>
+            </div>
+          </div>
+          <div class="sirius__description">
+            <h2>SIRIUS</h2>
+            <p>— первый полноценный искусственный интеллект, самостоятельно консультирующий людей по любым юридическим вопросам в режиме реального времени.</p>
+            <p>Sirius анализирует входящий запрос и оперативно генерирует квалифицированный ответ на основании юридической логики.</p>
+            <p>Доступ к системе предоставляется владельцу полиса в личном кабинете на нашем сайте.</p>
+          </div>
+          <ul class="sirius__features">
+            <li>▾ работает 24/7</li>
+            <li>▾ 100% точность и корректность ответов</li>
+            <li>▾ при необходимости, подключает живого специалиста</li>
+            <li>▾ не берет больничный и никогда не уволится</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="advantages" id="advantages">
+      <div class="container">
+        <h2>Преимущества сервиса</h2>
+        <ul class="advantages-grid">
+          <li>
+            <img src="images/icon-chat.svg" alt="Удобный формат" />
+            <h3>Удобный формат</h3>
+            <p>Консультируем 24/7 в любом удобном формате: чат, аудиозвонок, с помощью искусственного интеллекта Sirius в личном кабинете.</p>
+          </li>
+          <li>
+            <img src="images/icon-price.svg" alt="Доступная цена" />
+            <h3>Доступная цена</h3>
+            <p>Выбирайте комфортный для себя пакет юридической поддержки, оплачивая только то, что действительно нужно.</p>
+          </li>
+          <li>
+            <img src="images/icon-calculator.svg" alt="Налоговый калькулятор" />
+            <h3>Налоговый калькулятор</h3>
+            <p>Точный расчет налоговой нагрузки за считанные минуты с помощью телеграм-бота ILC_tax — это быстро и удобно!</p>
+          </li>
+          <li>
+            <img src="images/icon-docs.svg" alt="Конструктор документов" />
+            <h3>Конструктор документов</h3>
+            <p>Доступ к более чем 9500 готовых и проработанных документов для бизнеса — бесплатно!</p>
+          </li>
+          <li>
+            <img src="images/icon-free.svg" alt="Бесплатный доступ" />
+            <h3>Бесплатный доступ для всех, кто зарегистрируется</h3>
+            <p>Конструктор с ограниченным количеством документов на базе телеграм-бота</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="tariffs" id="tariffs">
+      <div class="container">
+        <h2>Тарифы</h2>
+        <p class="tariffs-subtitle">для всех и для каждого</p>
+        <div class="tariff-tabs">
+          <button class="tab-btn active" data-tab="month">1 месяц</button>
+          <button class="tab-btn" data-tab="year">Год</button>
+        </div>
+        <div class="tariff-card tariff-card--free">
+          <div class="tariff-header">
+            <span class="tariff-tag">ЛЕГКИЙ СТАРТ</span>
+            <h3>Бесплатно</h3>
+            <p>Для ознакомления с сервисом и его возможностями</p>
+          </div>
+          <div class="tariff-content">
+            <h4>Для Вас доступно</h4>
+            <ul class="tariff-features">
+              <li>Конструктор документов</li>
+              <li>Sirius</li>
+              <li>Личный кабинет (базовая версия)</li>
+              <li>1 устная первичная консультация</li>
+            </ul>
+            <a href="#" class="tariff-link">Подробнее →</a>
+          </div>
+          <div class="tariff-footer">
+            <button class="btn btn--primary">Оставить заявку</button>
+          </div>
+        </div>
+        <div class="tariffs-main-grid">
+          <div class="tariff-card">
+            <div class="tariff-header">
+              <span class="tariff-tag">СТАНДАРТ</span>
+              <h3>$28/месяц</h3>
+              <p>Для физических лиц</p>
+            </div>
+            <div class="tariff-content">
+              <h4>Для Вас доступно</h4>
+              <ul class="tariff-features">
+                <li>Бесплатная телефонная линия + функция "перезвоните мне"</li>
+                <li>Доступ к Sirius 24/7</li>
+                <li>Личный кабинет (полная версия)</li>
+                <li>Конструктор документов</li>
+                <li>Устные и письменные консультации</li>
+              </ul>
+              <a href="#" class="tariff-link">Подробнее →</a>
+            </div>
+            <div class="tariff-footer">
+              <button class="btn btn--primary">Оставить заявку</button>
+            </div>
+          </div>
+          <div class="tariff-card">
+            <div class="tariff-header">
+              <span class="tariff-tag">БИЗНЕС-КОНСУЛЬТАНТ</span>
+              <h3>$38/месяц</h3>
+              <p>Для частных лиц и фрилансеров</p>
+            </div>
+            <div class="tariff-content">
+              <h4>Для Вас доступно</h4>
+              <ul class="tariff-features">
+                <li>Бесплатная телефонная линия + функция "перезвоните мне"</li>
+                <li>Доступ к первому юридическому интеллекту Sirius 24/7</li>
+                <li>Пакет документов для открытия бизнеса в РФ</li>
+                <li>Сопровождение сделок</li>
+                <li>Устные и письменные консультации юристов 24/7</li>
+              </ul>
+              <a href="#" class="tariff-link">Подробнее →</a>
+            </div>
+            <div class="tariff-footer">
+              <button class="btn btn--primary">Оставить заявку</button>
+            </div>
+          </div>
+          <div class="tariff-card">
+            <div class="tariff-header">
+              <span class="tariff-tag">БИЗНЕС-ПРЕМИУМ</span>
+              <h3>$49/месяц</h3>
+              <p>Для среднего бизнеса</p>
+            </div>
+            <div class="tariff-content">
+              <h4>Для Вас доступно</h4>
+              <ul class="tariff-features">
+                <li>Разработка уникальных договоров любой сложности</li>
+                <li>Доступ к первому юридическому искусственно му интеллекту Sirius — 24/7</li>
+                <li>Регистрация компаний и открытия счетов в РФ</li>
+                <li>Сопровождение сделок любой сложности</li>
+                <li>Устные и письменные консультации юристов 24/7</li>
+              </ul>
+              <a href="#" class="tariff-link">Подробнее →</a>
+            </div>
+            <div class="tariff-footer">
+              <button class="btn btn--primary">Оставить заявку</button>
+            </div>
+          </div>
+          <div class="tariff-card">
+            <div class="tariff-header">
+              <span class="tariff-tag">МЕЖДУНАРОДНЫЙ БИЗНЕС</span>
+              <h3>$98/месяц</h3>
+              <p>Для ведения бизнеса за рубежом</p>
+            </div>
+            <div class="tariff-content">
+              <h4>Для Вас доступно</h4>
+              <ul class="tariff-features">
+                <li>Разработка уникальных договоров любой сложности</li>
+                <li>Консультации и сопровождение по регистрации компаний и банковских счетов по всему миру</li>
+                <li>Оказание юридических услуг на английском языке</li>
+                <li>Консультации по международному праву</li>
+                <li>Сопровождение сделок любой сложности</li>
+              </ul>
+              <a href="#" class="tariff-link">Подробнее →</a>
+            </div>
+            <div class="tariff-footer">
+              <button class="btn btn--primary">Оставить заявку</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="partner" id="partner">
+      <div class="partner__header">
+        <div class="partner__header-content">
+          <h2>Станьте партнером ILC</h2>
+          <p>и зарабатывайте на рекомендациях в любое время, из любой точки мира</p>
+        </div>
+        <div class="partner__header-graphic">
+          <img src="images/partner-bg.png" alt="Глобус и люди" class="partner__bg-image">
+        </div>
+      </div>
+      <div class="container partner__content">
+        <div class="partner-cards">
+          <div class="partner-card">
+            <div class="partner-card__icon">
+              <img src="images/icon-money.svg" alt="Высокие бонусы">
+            </div>
+            <div class="partner-card__text">
+              <h3>Высокие бонусы</h3>
+              <p>Вы получаете до 35% от стоимости каждого полиса, который был куплен по вашей рекомендации. К примеру: юридический полис "Международный бизнес" стоит $750/год, с него вы зарабатываете $260.</p>
+            </div>
+          </div>
+          <div class="partner-card">
+            <div class="partner-card__icon">
+              <img src="images/icon-check.svg" alt="Полезный продукт">
+            </div>
+            <div class="partner-card__text">
+              <h3>Полезный продукт</h3>
+              <p>Сервис ILC — это ваша личная команда юристов, которая работает в формате "здесь и сейчас", 24/7, без выходных. Нужна помощь? Всего 1 клик и персональный юрист ILC уже решает ваш вопрос. Это в несколько раз дешевле и быстрее, чем искать частного специалиста.</p>
+            </div>
+          </div>
+          <div class="partner-card">
+            <div class="partner-card__icon">
+              <img src="images/icon-globe.svg" alt="Широкая аудитория">
+            </div>
+            <div class="partner-card__text">
+              <h3>Широкая аудитория</h3>
+              <p>Качественная юридическая помощь нужна абсолютно всем: бизнесу, семьям, крупным компаниям, экспертам и частным лицам. Рекомендуй полис ILC, и ты поможешь людям оперативно решать жизненные задачи в 1 клик.</p>
+            </div>
+          </div>
+          <div class="partner-card">
+            <div class="partner-card__icon">
+              <img src="images/icon-graduation.svg" alt="Обучение и поддержка">
+            </div>
+            <div class="partner-card__text">
+              <h3>Обучение и поддержка</h3>
+              <p>Вы получите доступ в личный кабинет с подробной информацией о том, как:
+                <br>- эффективно привлекать клиентов,
+                <br>- отслеживать конверсию,
+                <br>- повышать свой доход,
+                <br>- обновлять средства и многое другое.
+                <br>Мы поддержим вас на всех этапах.</p>
+            </div>
+          </div>
+        </div>
+
+        <button class="btn btn--primary">Стать партнером</button>
+      </div>
+    </section>
+    <section class="steps" id="steps">
+      <div class="container">
+        <h2>Начать легко</h2>
+        <div class="steps-grid">
+          <div class="steps-col">
+            <div class="step-card">
+              <div class="step-number">1</div>
+              <h3>Регистрация</h3>
+              <p>Заполните простую форму для участия в программе и активируйте клиентский пакет.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-number">2</div>
+              <h3>Обучение</h3>
+              <p>Вас ждут полезные обучающие материалы, с помощью которых вы легко сможете монетизировать свое время.</p>
+            </div>
+          </div>
+          <div class="steps-col steps-col--tall">
+            <div class="step-card">
+              <div class="step-illustration">
+                <img src="images/icon-strategy.svg" alt="Графики и человек">
+              </div>
+              <div class="step-number">3</div>
+              <h3>Стратегия</h3>
+              <p>Воспользуйтесь подробным и понятным алгоритмом действий для достижения классных результатов.</p>
+            </div>
+          </div>
+          <div class="steps-col steps-col--result">
+            <div class="step-card step-card--result">
+              <div class="step-illustration">
+                <img src="images/icon-target.svg" alt="Цель и стрелка">
+              </div>
+              <h3>Результат</h3>
+              <p>Зарабатывайте до 35% с каждой покупки полиса по вашей партнерской ссылке с первых дней после регистрации.</p>
+              <button class="btn btn--primary">Начать зарабатывать</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="forecasts" id="forecasts">
+      <div class="container">
+        <div class="forecasts__content">
+          <h2>Прогнозы партнерской программы на 2021 год</h2>
+          <ul class="forecasts__stats">
+            <li>
+              <span class="forecast-number">$2 млн.</span>
+              <p>Заработают партнеры ILC</p>
+            </li>
+            <li>
+              <span class="forecast-number">10 000+</span>
+              <p>Полисов будет оформлено по партнерским ссылкам</p>
+            </li>
+            <li>
+              <span class="forecast-number">800+</span>
+              <p>Партнеров присоединится к нам</p>
+            </li>
+            <li>
+              <span class="forecast-number">$1500</span>
+              <p>Средний доход партнера в месяц</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="director" id="director">
+      <div class="container">
+        <div class="director-content">
+          <figure class="director-photo">
+            <img src="images/director.jpg" alt="Наталья Гуторова" />
+            <blockquote class="director-quote">
+              «Я лично буду поддерживать вас на всех этапах развития в программе. Обращайтесь ко мне с любым вопросом email.»
+            </blockquote>
+          </figure>
+          <div class="director-info">
+            <p class="director-title">Руководитель ООО ILC</p>
+            <h2>Наталья Гуторова</h2>
+            <p class="director-subtitle">10 лет в управлении и юриспруденции</p>
+            <p>Мы стараемся окружить заботой и создать максимально комфортные условия для развития каждого партнера:</p>
+            <ul>
+              <li>личный наставник,</li>
+              <li>пошаговое обучение,</li>
+              <li>готовые инструменты для продвижения</li>
+              <li>и мгновенные выплаты бонусов.</li>
+            </ul>
+            <p>Больше деталей партнерской программы смотрите в личном кабинете после регистрации.</p>
+            <button class="btn btn--primary" id="openModal9">Зарегистрироваться</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-logo">
+          <span>ILC</span>
+          <small>International Legal Center</small>
+        </div>
+        <p>Первый цифровой международный юридический центр</p>
+        <div class="footer-social">
+          <a href="#" aria-label="VK">vk</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="Twitter">tw</a>
+          <a href="#" aria-label="Facebook">fb</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>©2021 International Legal Center | Разработано: effex-it.com</p>
+        <div class="footer-links">
+          <a href="#">Политика конфиденциальности</a>
+          <a href="#">Пользовательское соглашение</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <dialog class="modal" id="contactModal">
+    <button class="modal-close" id="closeModal" aria-label="Закрыть">&times;</button>
+    <h2>Свяжитесь с нами</h2>
+    <form id="contactForm">
+      <label for="name">Имя</label>
+      <input type="text" id="name" name="name" required />
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required />
+      <label for="message">Сообщение</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+      <button type="submit" class="btn btn--primary">Отправить</button>
+    </form>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
